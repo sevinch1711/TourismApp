@@ -2,3 +2,4 @@
 - 2026-04-28: Refactor booking validation
 - 2026-05-14: Fix map marker clustering
 - 2026-08-25: Fix map marker clustering
+- 2026-09-04: Fix map marker clustering
