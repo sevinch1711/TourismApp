@@ -5,3 +5,4 @@
 - 2026-09-04: Fix map marker clustering
 - 2026-09-04: Fix map marker clustering
 - 2026-09-19: Update destination card UI
+- 2026-09-21: Update destination card UI
