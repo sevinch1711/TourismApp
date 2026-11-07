@@ -13,3 +13,4 @@
 - 2026-10-21: Update destination card UI
 - 2026-10-23: Update destination card UI
 - 2026-11-05: Refactor booking validation
+- 2026-11-07: Fix map marker clustering
