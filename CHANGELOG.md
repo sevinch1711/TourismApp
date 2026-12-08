@@ -20,3 +20,4 @@
 - 2026-11-30: Update destination card UI
 - 2026-12-02: Fix map marker clustering
 - 2026-12-04: Update module features
+- 2026-12-08: Update module features
